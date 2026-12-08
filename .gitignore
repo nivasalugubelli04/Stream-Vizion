@@ -1,0 +1,38 @@
+# Dependencies & Virtual Environments
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Build outputs
+frontend/dist/
+frontend/dist-ssr/
+
+# Runtime & media files
+backend/uploads/*
+backend/processed/*
+backend/data/jobs.json
+ai-engine/temp/*
+ai-engine/outputs/*
+ai-engine/inputs/*
+storage/frames/*
+storage/processed/*
+storage/uploads/*
+*.mp4
+*.mov
+*.webm
+*.mkv
+
+# Model weights
+ai-engine/Real-ESRGAN/weights/*.pth
+ai-engine/Real-ESRGAN/experiments/pretrained_models/*.pth
+
+# Logs & environment files
+*.log
+.env
+.env.local
+.DS_Store
